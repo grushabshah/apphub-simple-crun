@@ -1,0 +1,7 @@
+steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args: [ 'build', '-t', 'us-docker.pkg.dev/rushabshah-apphub-service1/us/busybox_prov:latest', '.' ]
+images: ['us-docker.pkg.dev/rushabshah-apphub-service1/us/busybox_prov:latest']
+options:
+  requestedVerifyOption: VERIFIED
+
